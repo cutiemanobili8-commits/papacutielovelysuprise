@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Papa Mere Papa ❤️</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+/* General Styles */
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+font-family: 'Poppins', sans-serif;
+background: linear-gradient(to right, #ffe6f0, #fff);
+color: #333;
+text-align: center;
+line-height: 1.6;
+}
+
+.container {
+padding: 50px 20px;
+max-width: 900px;
+margin: auto;
+}
+
+h1 {
+font-family: 'Great Vibes', cursive;
+font-size: 60px;
+color: #e60073;
+margin-bottom: 20px;
+}
+
+p {
+font-size: 20px;
+margin: 20px 0;
+text-align: justify;
+text-justify: inter-word;
+}
+
+img {
+width: 280px;
+height: 280px;
+object-fit: cover;
+border-radius: 50%;
+border: 5px solid #ff99c8;
+margin: 30px 0;
+box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+audio {
+margin-top: 25px;
+outline: none;
+}
+
+footer {
+margin-top: 50px;
+font-size: 16px;
+color: #777;
+}
+
+/* Button style (optional) */
+.button {
+display: inline-block;
+margin-top: 30px;
+padding: 12px 30px;
+background-color: #e60073;
+color: #fff;
+text-decoration: none;
+border-radius: 8px;
+font-weight: 600;
+transition: 0.3s;
+}
+.button:hover { background-color: #ff3385; }
+</style>
+</head>
+
+<body>
+<div class="container">
+<h1>Papa Mere Papa ❤️</h1>
+
+<!-- Essay-style tribute paragraph -->
+<p>
+My Papa is the most important person in my life. He is not just my father, but my guide, my protector, and my inspiration.
+Every day, I feel grateful for his love, care, and endless support. From teaching me valuable lessons to making countless sacrifices,
+he has shown me the true meaning of dedication and responsibility. Whenever I face challenges, I think of him and find the courage to move forward.
+His words, his smile, and his presence bring warmth and comfort to my heart.
+I am proud to have such a wonderful father, and I pray for his happiness and health every day.
+My papa is truly my hero, and I can never thank him enough for everything he has done for me. ❤️
+</p>
+
+<!-- Papa's picture -->
+<img src="papa.jpg" alt="My Papa">
+
+<!-- Papa song -->
+<audio controls>
+<source src="papa-song.mp3" type="audio/mpeg">
+Your browser does not support the audio element.
+</audio>
+
+<!-- Optional button -->
+<a href="#" class="button">Papa, I Love You 💖</a>
+
+<footer>
+Made with ❤️ by Noor
+</footer>
+</div>
+</body>
+</html>
